@@ -1,0 +1,11 @@
+Machine Learning Workflow
+
+1. Load Dataset
+2. Explore Dataset
+3. Identify Features and Labels
+4. Split Data into Training and Testing Sets
+5. Train Linear Regression Model
+6. Make Predictions
+7. Evaluate Model
+8. Visualize Results
+9. Predict Using New Data

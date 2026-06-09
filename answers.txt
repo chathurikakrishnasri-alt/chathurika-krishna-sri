@@ -1,0 +1,20 @@
+1. What is Machine Learning?
+Machine Learning enables computers to learn from data and make predictions.
+
+2. What are Features?
+Features are input variables used by a model.
+
+3. What are Labels?
+Labels are the outputs that the model predicts.
+
+4. What is Train-Test Split?
+It divides data into training data and testing data.
+
+5. What is Linear Regression?
+Linear Regression is a machine learning algorithm used to predict continuous values.
+
+6. What is MAE?
+Mean Absolute Error measures the average prediction error.
+
+7. What is R² Score?
+R² Score shows how well the model fits the data.
